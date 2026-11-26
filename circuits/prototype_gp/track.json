@@ -1,0 +1,17 @@
+{
+  "name": "Prototype GP 01",
+  "type": "original F1-inspired circuit",
+  "target_length_m": 5000.0,
+  "actual_length_m": 5000.0,
+  "track_width_m": 14.0,
+  "sample_spacing_m": 2.0,
+  "checkpoint_count": 20,
+  "validation": {
+    "centerline_simple": true,
+    "left_boundary_simple": true,
+    "right_boundary_simple": true,
+    "track_polygon_valid": true,
+    "minimum_corner_radius_m": 54.7
+  },
+  "notes": "Geometric validation only; vehicle drivability and racing line not yet tested."
+}
