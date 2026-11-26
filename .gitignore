@@ -142,5 +142,9 @@ __pycache__/
 !circuits/**/*.csv
 !circuits/**/*.json
 
+models/
+logs/
+camera_test.png
+
 # AWS DeepRacer specific (if any)
 # Add any specific files or folders related to DeepRacer simulation
