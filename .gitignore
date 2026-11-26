@@ -136,6 +136,7 @@ __pycache__/
 *.pyc
 
 *.csv
+*.json
 
 # AWS DeepRacer specific (if any)
 # Add any specific files or folders related to DeepRacer simulation
